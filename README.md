@@ -4,5 +4,7 @@
 
 ## 실행 화면
 <img width="1097" height="604" alt="image" src="https://github.com/user-attachments/assets/e87c8893-8acb-4582-86a7-5386dd7a1322" />
+
+
 ## 구현 시 어려웠던 점
 - 버튼 클릭 시 랜덤 색상을 만드는 코드를 이해하는 것이 조금 어려웠지만, RGB 개념을 공부하며 해결했습니다.
