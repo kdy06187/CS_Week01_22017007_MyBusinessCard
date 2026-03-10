@@ -2,6 +2,12 @@ namespace MyBusinessCard
 {
     public partial class Form1 : Form
     {
+        List<Image> images = new List<Image>
+        {
+            Properties.Resources.cat1,
+            Properties.Resources.cat2
+        };
+        int i = 0;
         public Form1()
         {
             InitializeComponent();
@@ -23,7 +29,13 @@ namespace MyBusinessCard
 
         private void button3_Click(object sender, EventArgs e)
         {
-            pictureBox1.Image = Properties.Resources.cat2;
+            pictureBox1.Image = images[i%images.Count];
+            i++;
+            if( i == images.Count )
+            {
+                i = 0;
+            }
+
         }
 
    
